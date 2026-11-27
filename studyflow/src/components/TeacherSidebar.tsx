@@ -73,7 +73,7 @@ export const TeacherSidebar: React.FC<TeacherSidebarProps> = ({
           {/* Inner Content Area */}
           <div className="absolute inset-[2.5px] bg-gradient-to-b from-white via-[#fcfdff] to-[#f0f4f9] rounded-[22px] z-10 flex items-center justify-center overflow-hidden ring-1 ring-cyan-500/20 shadow-[inset_0_2px_4px_rgba(255,255,255,0.8),0_4px_12px_rgba(0,0,0,0.15)]">
             <img 
-              src="/assets/aistudio/image_01a75996.png" 
+              src="/assets/aistudio/logo_studyflow_clean.png" 
               alt="StudyFlow" 
               className="w-full h-auto max-h-24 object-contain brightness-[1.05] contrast-[1.05] drop-shadow-sm scale-[1.1] origin-center group-hover:scale-[1.18] transition-transform duration-500"
             />
